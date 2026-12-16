@@ -1,6 +1,6 @@
 # Hi, I'm Laxmikant Rakhade 👋
 
-**Software Developer Intern at RuFocus** · B.Tech CSE student at RTMNU, Nagpur
+**Software Developer Intern at RuFocus, Hyderabad** · B.Tech CSE student at RTMNU, Nagpur
 
 I build web applications and machine learning projects, from responsive front-ends to ML models served through Flask APIs.
 
