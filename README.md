@@ -10,6 +10,18 @@ I build web applications and machine learning projects, from responsive front-en
 
 ---
 
+## 🎓 Final Year Project (Team)
+
+### 🌿 [Greenline Nagpur: Eco-Routing & Green Logistics Platform](https://github.com/SonalShukla-projects/Greenline-Nagpur-Portal)
+🔗 **Live:** https://greenline-nagpur-portal-1.onrender.com
+
+A full-stack logistics platform for Nagpur that finds carbon-efficient delivery routes using topography and ML-based traffic prediction. It has separate portals for **customers** (book eco-friendly deliveries), **drivers** (view assigned trips on an interactive map) and **administrators** (inspect orders and assign verified drivers).
+
+**Tech:** Python · FastAPI · SQLAlchemy · Scikit-Learn · NetworkX · JWT · SQLite · JavaScript · Render
+*Built as a team final year project. I am a contributor to the repository.*
+
+---
+
 ## 🚀 Featured Projects
 
 | Project | What it does | Tech |
@@ -20,6 +32,15 @@ I build web applications and machine learning projects, from responsive front-en
 | [**Fest Registration Management**](https://github.com/LaxmikantRakhade/Real-Time-Fest-Registration-Management) · [Live](https://real-time-fest-registration-management-3.onrender.com) | College fest platform with event registration, QR code e-passes, a volunteer QR scanner for gate check-in, and a live admin dashboard with announcements and CSV export, all updating in real time | Node.js · Express · Socket.IO · SQLite · Jest |
 | [**Test Case Execution & Coverage Logger**](https://github.com/LaxmikantRakhade/Test-Case-Execution-Coverage-Logger) · [Live](https://test-case-execution-coverage-logger.onrender.com) | Test management platform: organise test suites, run test cases step by step, and track coverage and pass rates with CSV and printable reports | Python · Flask · SQLite |
 | [**AI Weather Advisory System**](https://github.com/LaxmikantRakhade/AI-Based_Weather_Advisory_System_AI_PROJECT) · [Live](https://laxmikantrakhade.github.io/AI-Based_Weather_Advisory_System_AI_PROJECT/) | Uses Bayesian inference on temperature, humidity and wind to predict risks like thunderstorms, heavy rain and heatwaves, with confidence scores, step-by-step calculation and reading history charts | JavaScript · HTML · CSS · Python |
+
+---
+
+## 🤝 Collaborations
+
+| Project | My contribution |
+|---|---|
+| [**⚡ Electric Button Animation**](https://github.com/SonalShukla-projects/ELECTRIC-BUTTON-ANIMATION) · [Live](https://sonalshukla-projects.github.io/ELECTRIC-BUTTON-ANIMATION/) | Created the UI design and front-end (HTML, CSS), with changes merged through 4 pull requests |
+| [**🏔️ HimalayaAlert: GLOF & Landslide Early Warning System**](https://github.com/SonalShukla-projects/HimalayaAlert-Glacial-Lake-Outburst-Flood-GLOF-Landslide-Early-Warning-Mission-Control-System) | Contributor: real-time disaster early-warning platform with GIS maps, flood simulation and live sensor charts |
 
 ---
 
