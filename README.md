@@ -43,7 +43,6 @@ A full-stack logistics platform for Nagpur that finds carbon-efficient delivery 
 | Project | My contribution |
 |---|---|
 | [**⚡ Electric Button Animation**](https://github.com/SonalShukla-projects/ELECTRIC-BUTTON-ANIMATION) · [Live](https://sonalshukla-projects.github.io/ELECTRIC-BUTTON-ANIMATION/) | Created the UI design and front-end (HTML, CSS), with changes merged through 4 pull requests |
-| [**🏔️ HimalayaAlert: GLOF & Landslide Early Warning System**](https://github.com/SonalShukla-projects/HimalayaAlert-Glacial-Lake-Outburst-Flood-GLOF-Landslide-Early-Warning-Mission-Control-System) | Contributor: real-time disaster early-warning platform with GIS maps, flood simulation and live sensor charts |
 
 ---
 
