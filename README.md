@@ -18,7 +18,8 @@ I build web applications and machine learning projects, from responsive front-en
 A full-stack logistics platform for Nagpur that finds carbon-efficient delivery routes using topography and ML-based traffic prediction. It has separate portals for **customers** (book eco-friendly deliveries), **drivers** (view assigned trips on an interactive map) and **administrators** (inspect orders and assign verified drivers).
 
 **Tech:** Python · FastAPI · SQLAlchemy · Scikit-Learn · NetworkX · JWT · SQLite · JavaScript · Render
-*Built as a team final year project. I am a contributor to the repository.*
+**My role:** UI/UX design and front-end development (HTML, CSS, JavaScript): designed and built the role-based portals for customers, drivers and administrators.
+*Built as a team final year project.*
 
 ---
 
