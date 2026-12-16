@@ -47,7 +47,7 @@ A full-stack logistics platform for Nagpur that finds carbon-efficient delivery 
 
 ## 🛠️ Tech Stack
 
-- **Languages:** JavaScript · Python · SQL · C
+- **Languages:** JavaScript · Python · SQL
 - **Web:** HTML · CSS · Node.js · Express · Flask · FastAPI · Socket.IO · REST APIs
 - **ML & Data:** Scikit-Learn · TensorFlow / Keras · Pandas · NumPy · Matplotlib
 - **Databases & Tools:** SQLite · Git · GitHub · Jest · Jupyter
