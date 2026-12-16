@@ -1,116 +1,43 @@
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%">
-</div>
+# Hi, I'm Laxmikant Rakhade 👋
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hey+there!+I'm+Laxmikant+Rakhade+👋;CSE+Student+💻;Full+Stack+Developer+🚀;Learning+%7C+Coding+%7C+Growing" />
-</h1>
+**Software Developer Intern at RuFocus** · B.Tech CSE student at RTMNU, Nagpur
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40">
-  <b>Passionate about building applications and solving real-world problems</b>
-  <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="40">
+I build web applications and machine learning projects, from responsive front-ends to ML models served through Flask APIs.
+
+- 💼 Currently working on AI and software development projects as a Software Developer Intern at **RuFocus Private Limited**
+- 🌱 Learning full-stack JavaScript through the 100xDevs cohort
+- 🎯 Interested in Web Development, Machine Learning and NLP
+
+---
+
+## 🚀 Featured Projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| [**Greenline: Carbon Analytics Platform**](https://github.com/LaxmikantRakhade/carbon-tracker) | Full-stack logistics platform with real-time carbon tracking, A* route optimization and ML-based traffic prediction, with Admin, Customer and Driver dashboards | Python · FastAPI · SQLAlchemy · XGBoost · NetworkX · JWT · Leaflet.js |
+| [**Rumor Detection using NLP**](https://github.com/LaxmikantRakhade/Rumor-Detection-on-WhatsApp-Telegram-using-NLP) · [Live](https://rumor-detection-on-whatsapp-telegram-r6qa.onrender.com) | Flags likely rumors in WhatsApp/Telegram forwards, explains the red flags and names the official source to verify with. Includes a REST API | Python · Flask · Scikit-Learn · TF-IDF · Logistic Regression |
+| [**Flood Prediction**](https://github.com/LaxmikantRakhade/Flood-Prediction-MACHINE_LEARNING_PROJECT) | Predicts flood risk from 20 environmental factors on 50,000 records, comparing 5 ML models (Random Forest: ~90% classification accuracy) | Python · Scikit-Learn · Pandas · Matplotlib |
+| [**Fest Registration Management**](https://github.com/LaxmikantRakhade/Real-Time-Fest-Registration-Management) · [Live](https://real-time-fest-registration-management-3.onrender.com) | College fest platform with event registration, QR code e-passes, a volunteer QR scanner for gate check-in, and a live admin dashboard with announcements and CSV export, all updating in real time | Node.js · Express · Socket.IO · SQLite · Jest |
+| [**Test Case Execution & Coverage Logger**](https://github.com/LaxmikantRakhade/Test-Case-Execution-Coverage-Logger) · [Live](https://test-case-execution-coverage-logger.onrender.com) | Test management platform: organise test suites, run test cases step by step, and track coverage and pass rates with CSV and printable reports | Python · Flask · SQLite |
+| [**AI Weather Advisory System**](https://github.com/LaxmikantRakhade/AI-Based_Weather_Advisory_System_AI_PROJECT) · [Live](https://laxmikantrakhade.github.io/AI-Based_Weather_Advisory_System_AI_PROJECT/) | Uses Bayesian inference on temperature, humidity and wind to predict risks like thunderstorms, heavy rain and heatwaves, with confidence scores, step-by-step calculation and reading history charts | JavaScript · HTML · CSS · Python |
+
+---
+
+## 🛠️ Tech Stack
+
+- **Languages:** JavaScript · Python · SQL · C
+- **Web:** HTML · CSS · Node.js · Express · Flask · FastAPI · Socket.IO · REST APIs
+- **ML & Data:** Scikit-Learn · TensorFlow / Keras · Pandas · NumPy · Matplotlib
+- **Databases & Tools:** SQLite · Git · GitHub · Jest · Jupyter
+
+<p>
+  <img height="40" src="https://skillicons.dev/icons?i=js,python,html,css,nodejs,express,flask,fastapi,sqlite,git,github&perline=11" />
 </p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=HTML+%7C+CSS+%7C+JavaScript;C;Power+BI+%7C+Tableau;Git+%7C+GitHub;Always+Learning+🚀" />
-</p>
-
 ---
 
-## 📊 GitHub Analytics
+## 📫 Connect with me
 
-<div align="center">
-  <!-- ✅ FULLY TRANSPARENT -->
-  <img src="https://github-readme-stats.vercel.app/api?username=laxmikantrakhade&show_icons=true&theme=transparent&hide_border=true" height="180"/>
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=laxmikantrakhade&layout=compact&theme=transparent&hide_border=true" height="180"/>
-</div>
-
-<div align="center">
-  <!-- ✅ TRANSPARENT STREAK -->
-  <img src="https://streak-stats.demolab.com?user=laxmikantrakhade&theme=transparent&hide_border=true" />
-</div>
-
----
-
-## 🏆 Achievements
-
-<div align="center">
-
-![](https://github-profile-trophy.vercel.app/?username=laxmikantrakhade&theme=flat&no-frame=true&no-bg=true&margin-w=10)
-
-</div>
-
----
-
-## 💻 Tech Stack
-
-<div align="center">
-
-<table>
-<tr>
-<td align="center"><img height='40' src="https://skillicons.dev/icons?i=html"><br>HTML</td>
-<td align="center"><img height='40' src="https://skillicons.dev/icons?i=css"><br>CSS</td>
-<td align="center"><img height='40' src="https://skillicons.dev/icons?i=js"><br>JavaScript</td>
-
-<td align="center">
-  <img height='40' src="https://skillicons.dev/icons?i=python"><br>
-  Python<br>
-  <img src="https://img.shields.io/badge/Currently%20Learning-FFEB3B?style=for-the-badge&logo=python&logoColor=black"/>
-</td>
-
-<td align="center"><img height='40' src="https://skillicons.dev/icons?i=c"><br>C</td>
-</tr>
-
-<tr>
-<td align="center">
-  <img height='40' src="https://img.icons8.com/color/48/power-bi.png"/><br>Power BI
-</td>
-
-<td align="center">
-  <img height='40' src="https://img.icons8.com/color/48/tableau-software.png"/><br>Tableau
-</td>
-
-<td align="center">
-  <img height='40' src="https://skillicons.dev/icons?i=git"><br>Git
-</td>
-
-<td align="center">
-  <img height='40' src="https://skillicons.dev/icons?i=github"><br>GitHub
-</td>
-</tr>
-
-</table>
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://laxmikantrakhade.github.io">
-  <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white"/>
-</a>
-
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:shrikantrakhade1@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Mario_Gameplay.gif?raw=true" width="600">
-
-### 💡 "Keep learning, keep building 🚀"
-
-</div>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/laxmikant-rakhade2006/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://laxmikantrakhade.github.io)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laxmikantrakhade09@gmail.com)
