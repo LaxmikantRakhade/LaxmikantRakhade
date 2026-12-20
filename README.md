@@ -12,7 +12,7 @@ I build web applications and machine learning projects, from responsive front-en
 
 ## 🎓 Final Year Project (Team)
 
-### 🌿 [Greenline Nagpur: Eco-Routing & Green Logistics Platform](https://github.com/LaxmikantRakhade/Greenline-Nagpur-Portal)
+### 🌿 [Greenline Nagpur: Eco-Routing & Green Logistics Platform](https://github.com/SonalShukla-projects/Greenline-Nagpur-Portal)
 🔗 **Live:** https://greenline-nagpur-portal-1.onrender.com · **Team repo:** [SonalShukla-projects/Greenline-Nagpur-Portal](https://github.com/SonalShukla-projects/Greenline-Nagpur-Portal)
 
 A full-stack logistics platform for Nagpur that finds carbon-efficient delivery routes using topography and ML-based traffic prediction. It has separate portals for **customers** (book eco-friendly deliveries), **drivers** (view assigned trips on an interactive map) and **administrators** (inspect orders and assign verified drivers).
